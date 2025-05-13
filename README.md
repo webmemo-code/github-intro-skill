@@ -1,3 +1,5 @@
+[![GitHub last commit](https://img.shields.io/github/last-commit/webmemo-code/github-to-be-deleted)](https://github.com/webmemo-code/github-to-be-deleted/commits)
+
 <header>
 
 <!--
